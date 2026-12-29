@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Paul Dong</title>
+  <meta name="description" content="Paul Dong — Research Engineer at Snowflake and Mathematics &amp; Statistics student at the University of Toronto. Post-training, reward design, and data for LLMs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="sidenav" aria-label="Sections">
+    <a href="#intro" data-target="intro">Intro</a>
+    <a href="#experience" data-target="experience">Experience</a>
+    <a href="#research" data-target="research">Research</a>
+    <a href="#blog" data-target="blog">Blog</a>
+    <a href="#awards" data-target="awards">Awards</a>
+  </nav>
+
+  <main>
+    <!-- ========== INTRO ========== -->
+    <section id="intro" class="section section--intro">
+
+      <div class="intro">
+        <img class="intro__photo reveal" src="assets/photo.jpg" alt="Paul Dong" width="160" height="160" />
+        <h1 class="intro__name reveal">Paul Dong</h1>
+        <p class="intro__lede reveal">
+          I am an engineer and researcher. I work on training/eval data, recipe, and RL environments for LLMs
+          at Snowflake. I also work on research and product for Cortex Code, our harness for
+          software and data engineering. Currently, I am an undergrad student at University of Toronto, double majoring in Math
+          and Statistics.
+        </p>
+
+        <div class="links reveal">
+          <a class="link" href="https://www.linkedin.com/in/pauldong1" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="link" href="https://github.com/rhinosaur0" target="_blank" rel="noopener">GitHub</a>
+          <a class="link" href="mailto:paulkdong@gmail.com">Email</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section id="experience" class="section">
+      <header class="section__head reveal">
+        <h2>Experience</h2>
+      </header>
+
+      <ol class="timeline">
+        <li class="role reveal">
+          <div class="role__when">Nov 2025 — Present<span>Toronto, ON</span></div>
+          <div class="role__body">
+            <h3>Research Engineer <span>· Snowflake</span></h3>
+            <ul>
+              <li>Training/eval data for SQL tab-autosuggest model in Snowflake worksheets</li>
+              <li>Core components of coding agent harness Cortex Code such as Auto Mode</li>
+              <li>Training recipe and RL environments for data engineering agent</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="role reveal">
+          <div class="role__when">May 2025 — Nov 2025<span>San Francisco, CA</span></div>
+          <div class="role__body">
+            <h3>Founding Research Engineer <span>· TensorStax (acquired by Snowflake)</span></h3>
+            <ul>
+              <li>Synthetic text-to-dbt data</li>
+              <li>Training recipes, RL infra, RL environments, and agent evaluation</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ========== RESEARCH ========== -->
+    <section id="research" class="section">
+      <header class="section__head reveal">
+        <h2>Research</h2>
+      </header>
+
+      <div class="papers">
+        <article class="paper reveal">
+          <div class="paper__meta"><span>ICLR 2027</span></div>
+          <h3>Context-Grounded Data Curation and Gate-First RL Reward Design for SQL Autocomplete</h3>
+          <p class="paper__authors">Yueqin Yin*, <strong>Paul Dong*</strong>, Anni Li*, Yite Wang*, Arun Ponnusamy, Jaeseong Lee, Chiu Wah So, Mingyuan Zhou, Yuxiong He, Khalid Bijon, Zhewei Yao</p>
+          <a class="paper__link" href="https://openreview.net/pdf?id=2zNMbonNRe" target="_blank" rel="noopener">OpenReview ↗</a>
+        </article>
+
+        <article class="paper reveal">
+          <div class="paper__meta"><span>arXiv</span></div>
+          <h3>Thinkquel: A Model Dedicated to Text-to-dbt Using Synthetic Data and a Span-Aware Objective</h3>
+          <p class="paper__authors">Anni Li*, Aria Attar*, <strong>Paul Dong*</strong></p>
+          <a class="paper__link" href="https://arxiv.org/pdf/2510.00186" target="_blank" rel="noopener">arXiv ↗</a>
+        </article>
+
+        <p class="paper__note reveal">* Equal contribution</p>
+      </div>
+    </section>
+
+    <!-- ========== BLOG ========== -->
+    <section id="blog" class="section">
+      <header class="section__head reveal">
+        <h2>Blog</h2>
+      </header>
+
+      <div class="posts" id="posts"></div>
+    </section>
+
+    <!-- ========== AWARDS ========== -->
+    <section id="awards" class="section">
+      <header class="section__head reveal">
+        <h2>Awards</h2>
+      </header>
+
+      <ul class="earlier__list awards">
+        <li class="reveal">
+          <span class="earlier__mark">19th</span>
+          <div><strong>Canadian Mathematical Olympiad</strong><span>National placement; Team Canada selection test for the International Mathematical Olympiad</span></div>
+        </li>
+        <li class="reveal">
+          <span class="earlier__mark">1st</span>
+          <div><strong>Fermat Math Competition</strong><span>Provincial champion</span></div>
+        </li>
+        <li class="reveal">
+          <span class="earlier__mark">1st</span>
+          <div><strong>Canadian Music Competition (CANIMEX)</strong><span>National first place, piano, age 16 and under</span></div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+:root { --ink: #111; --ink-2: #333; --muted: #888; --line: #e8e8e8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: var(--ink); font: 400 17px/1.75 "Inter", system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; }
+.post-page { max-width: 700px; margin: 0 auto; padding: 56px 24px 96px; }
+.back { font-size: 14px; color: var(--muted); text-decoration: none; }
+.back:hover { color: var(--ink); }
+.back--end { display: inline-block; margin-top: 56px; }
+header { margin: 40px 0 40px; padding-bottom: 28px; border-bottom: 1px solid var(--line); }
+h1 { margin: 0 0 10px; font-size: clamp(32px, 5vw, 42px); line-height: 1.15; letter-spacing: -0.02em; font-weight: 600; }
+.byline { margin: 0; font-size: 14px; color: var(--muted); }
+.prose p { margin: 0 0 1.25em; color: var(--ink-2); }
+.prose em { font-style: italic; }
+figure { margin: 2.2em 0; text-align: center; }
+figure img { max-width: 100%; height: auto; border-radius: 6px; }
+figure.formula img { max-height: 90px; width: auto; border-radius: 0; }
+figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+.query { margin: 0 0 1.5em; padding: 16px 20px; background: #f7f7f5; border-left: 3px solid #ddd; border-radius: 4px; }
+.query__label { font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+.query p { margin: 0; font-size: 15px; line-height: 1.65; color: var(--ink-2); }
+mark { background: #fff2a8; color: inherit; padding: 0 2px; border-radius: 2px; }
+
+/* charts */
+figure.chart { text-align: left; }
+.chart { display: block; width: 100%; height: auto; font-family: "Inter", system-ui, sans-serif; overflow: visible; }
+.chart-legend { display: flex; gap: 20px; justify-content: center; margin-bottom: 6px; font-size: 13px; color: #555; }
+.chart-legend span { display: inline-flex; align-items: center; gap: 7px; }
+.chart-legend i { display: inline-block; width: 16px; height: 3px; border-radius: 2px; }
+figure.chart figcaption { text-align: center; }
+
+/* formulas */
+figure.math .tex { font-size: 1.15em; color: var(--ink); overflow-x: auto; }
+figure.math .katex-display { margin: 0.4em 0; }
+
+/* code */
+figure.code { text-align: left; }
+.codeblock {
+  margin: 0;
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fafaf9;
+  overflow-x: auto;
+  font: 400 13px/1.6 "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: #2b2b2b;
+  tab-size: 2;
+  font-variant-ligatures: none;
+  text-align: left;
+}
+.codeblock mark { background: #fff0a0; padding: 1px 2px; border-radius: 3px; }
+figure.code figcaption { text-align: center; }
+
+.chart text { font-variant-ligatures: none; }
