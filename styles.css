@@ -80,6 +80,7 @@ main { margin-left: var(--nav-w); }
 }
 .intro__name { margin: 0; font-size: clamp(40px, 5vw, 56px); font-weight: 600; letter-spacing: -0.02em; line-height: 1.1; }
 .intro__lede { margin: 20px 0 28px; font-size: 18px; color: var(--ink-2); }
+.intro__lede + .intro__lede { margin-top: -12px; }
 
 .links { display: flex; flex-wrap: wrap; gap: 28px; }
 .link {
